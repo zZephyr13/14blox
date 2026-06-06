@@ -1,0 +1,134 @@
+vertex_program UIVPParams null
+{
+    default_params
+    {
+        param_named_auto WorldViewProjection worldviewproj_matrix
+
+        param_named_auto FogColor fog_colour
+        param_named_auto FogParams fog_params
+    }
+
+    column_major_matrices false
+}
+
+fragment_program UIFPParams null
+{
+    default_params
+    {
+        param_named_auto FogColor fog_colour
+        param_named_auto FogParams fog_params
+    }
+
+    column_major_matrices false
+}
+
+vertex_program UIVP rsl: UIVPParams
+{
+	source ui.hlsl
+	target vs_1_1
+	entry_point UIVS
+}
+
+vertex_program UIFogVP rsl: UIVPParams
+{
+	source ui.hlsl
+	target vs_1_1
+	entry_point UIVS
+    preprocessor_defines PIN_FOG
+}
+
+fragment_program UIFP rsl: UIFPParams
+{
+	source ui.hlsl
+	target ps_2_0
+	entry_point UIPS
+}
+
+fragment_program UIFogFP rsl: UIFPParams
+{
+	source ui.hlsl
+	target ps_2_0
+	entry_point UIPS
+    preprocessor_defines PIN_FOG
+}
+
+abstract pass UIPassFFP
+{
+    lighting off
+
+    depth_write off
+    scene_blend alpha_blend
+
+    texture_unit
+    {
+        texture textures/SurfacesDefault.png
+        tex_address_mode clamp
+    }
+}
+
+abstract pass UIPassShaders
+{
+    depth_write off
+    scene_blend alpha_blend
+
+    texture_unit
+    {
+        texture textures/SurfacesDefault.png
+        tex_address_mode clamp
+    }
+}
+
+material UIWorld
+{
+    technique ffp
+    {
+        pass: UIPassFFP
+        {
+        }
+    }
+
+    technique default
+    {
+        pass: UIPassShaders
+        {
+            vertex_program_ref UIFogVP
+            {
+            }
+
+            fragment_program_ref UIFogFP
+            {
+            }
+        }
+    }
+}
+
+material UIScreen
+{
+    technique ffp
+    {
+        pass: UIPassFFP
+        {
+            depth_check off
+            cull_hardware none
+            fog_override true
+        }
+    }
+
+    technique default
+    {
+        pass: UIPassShaders
+        {
+            depth_check off
+            cull_hardware none
+            fog_override true
+
+            vertex_program_ref UIVP
+            {
+            }
+
+            fragment_program_ref UIFP
+            {
+            }
+        }
+    }
+}

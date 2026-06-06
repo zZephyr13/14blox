@@ -1,0 +1,225 @@
+/* 
+  Localizable.strings
+  RobloxMobile
+
+  Created by Ben Tkacheff on 11/7/12.
+  Copyright (c) 2012 ROBLOX. All rights reserved.
+*/
+
+// Login screen strings (say that ten times fast!)
+"UsernameWord" = "Username"; // Also used by sign up
+"PasswordWord" = "Password"; // Also used by sign up
+"LogoutConfirmation" = "Do you want to log out?";
+"LoginFailedTitle" = "Login Failed - %@";
+"RememberPassword" = "Remember Password";
+
+// Sign up screen strings
+"UsernameRequirements" = "3-20 alphanumeric characters, no spaces";
+"UsernameRequirementsShort" = "3-20 characters";
+"PasswordRequirements" = "6-20 characters with at least 2 numbers";
+"PasswordRequirementsShort" = "6-20 characters";
+"GenderWord" = "Gender";
+"SelectWord" = "Select";
+"BirthdayWord" = "Birthday";
+"BirthdayRequirements" = "Select Your Birthday";
+"EmailWord" = "Email";
+"EmailRequirements" = "(optional)";
+"EmailRequirementsUnder13" = "(parent's email)";
+"SignupWord" = "Sign Up";
+"ChooseOne" = "Choose one";
+"GenderBoy" = "Boy";
+"GenderGirl" = "Girl";
+"EntryIncorrectTitle" = "Please Check Entries";
+"EntryIncorrectBody" = "One or more of the fields are incorrect or empty.";
+"VerifyWord" = "Verify";
+"VerifyRequirements" = "Retype Password";
+"SignupFinePrint" = "By tapping 'Sign up' above, you are agreeing to our <a href='http://www.roblox.com/info/terms-of-service'>Terms of Service</a>, <a href='http://www.roblox.com/info/EULA.htm'>Licensing Agreement</a>, and <a href='http://www.roblox.com/Info/Privacy.aspx?layout=null'>Privacy Policy</a>.  We will not share your information with third parties.";
+"DoneWord" = "Done";
+"NextWord" = "Next";
+"SelectBirthday" = "Select Birthday";
+"SelectGender" = "Select Gender";
+"CloseWord" = "Close";
+"SigningUp" = "Signing Up...";
+"VerifyError" = "This password does not match the original password you entered.";
+"FieldsIncomplete" = "Not all required fields are filled";
+"NoSignupUsernameError" = "No username was entered, please enter a username.";
+"NoSignupPasswordError" = "No password specified, please enter a password.";
+"NoSignupVerifyPasswordError" = "Password was not verified, please enter password in 'Verify' field.";
+"NoSignupBirthdayError" = "No birthday specified, please select a birthday.";
+"NoSignupGenderError" = "No gender specified, please select a gender.";
+"UnknownError" = "Sorry! An unknown error occured during signup. Please try again later.";
+"PasswordNoMatch" = "Passwords do not match.  Please retype your password.";
+"UsernameTaken" = "This username is already taken! Tap here to try %@ instead!";
+"UsernameExplicit" = "This username is not allowed, please try another.";
+"PasswordWrong" = "Password must contain at least 2 digits, 4 letters, 1 symbol and be between 8-20 characters.";
+"VerifyPasswordWrong" = "The verify password does not match the password.";
+"UsernameTooShort" = "Username is too short. Please select a name that is 3-20 alphanumeric characters.";
+"UsernameTooLong" = "Username is too long. Please select a name that is 3-20 alphanumeric characters.";
+"CreateAccount" = "Create Account";
+"MaleWord" = "Male";
+"FemaleWord" = "Female";
+"AccountExists" = "I already have an account.";
+"LoginWordPeriod" = "Login.";
+
+// LoginViewController strings
+"LoginWord" = "Login";
+"LoginTitle" = "Log in";
+"Unknown Login Failure" = "Login Failure - Unknown error!";
+"LoggingIn" = "Logging In";
+"PlayNowButtonLabel" = "Play Now";
+"PlayButtonLabel" = "Play";
+
+// HomeViewController strings
+"GameWord" = "Games";
+"CatalogWord" = "Catalog";
+"InventoryWord" = "Inventory";
+"BuildersClubWord" = "Builders Club";
+"ProfileWord" = "Profile";
+"MessagesWord" = "Messages";
+"CommunityWord" = "Community";
+"YouAreCurrentlyLoggedInAs" = "You are currently signed in as a guest";
+"WelcomeToRoblox" = "Welcome to ROBLOX!";
+"SignupButton" = "Sign up";
+"LoginButton" = "Login";
+"YouMustLogin" = "Create an account or sign in to access this feature";
+"GroupsWord" = "Groups";
+"LeaderboardsWord" = "Leaderboards";
+
+// GameViewController strings
+"LaunchGame" = "Launching Game";
+"EndingGame" = "Game Closing";
+
+// AboutController string
+"AboutWord" = "About";
+"CloseWord" = "Close";
+"LegalText" = "ROBLOX, 'Online Building Toy', characters, logos, names, and all related indicia are trademarks of ROBLOX Corporation ©2013. US Patents 7,874,921. Patents pending. Contact us at info@roblox.com";
+"TermsOfService" = "Terms of Service";
+"LicensingAgreement" = "Licensing Agreement";
+"PrivacyPolicy" = "Privacy Policy";
+"AndWord" = "And";
+
+// UI Alert View stuff
+    // Upgrade strings
+    "RecommendUpgradeTitle" = "Upgrade available!";
+    "RecommendUpgradeBody" = "Your version of %@ is out of date and may not work properly. An upgrade is required.";
+    "RequireUpgradeTitle" = "Please Upgrade!";
+    "RequireUpgradeBody" = "Your version of %@ is out of date and will not work properly. Please upgrade immediately.";
+    "IgnoreButtonText" = "Not Now";
+    "UpgradeButtonText" = "Upgrade";
+
+    // Error strings
+    "GeneralGameStartError" = "There was an error starting this game.";
+    "MemoryError" = "We're sorry, this place uses too many parts for your device";
+    "ConnectionError" = "ROBLOX requires Internet connection";
+    "ConnectionErrorGameEnded" = "Cannot join this game because it has ended";
+    "ConnectionErrorGameFull" = "Cannot join this game because it is full";
+    "WiFiOnlyError" = "Cannot start game because you are not connected via WiFi (you can change this setting in the Settings App)";
+    "InvalidUsernameOrPw" = "Invalid username or password";
+    "TooManyAttempts" = "Too many attempts - please try after 5 minutes";
+    "NeedsExternalLogin" = "Your user account has issues, please try logging in using Safari or any other browser";
+    "UnsupportedDevicePlayError" = "ROBLOX Mobile currently supports Games on iPhone 4+, iPad 2+, and iPod touch 5th gen.";
+
+    // Button words
+    "CancelWord" = "Cancel";
+    "LogoutWord" = "Logout";
+    "RobloxWord" = "ROBLOX";
+    "OkWord" = "Ok";
+
+    // Bad user experience because place has too many xyz
+    "WarnPlaceIsNotIdeal" = "We're sorry, this place may not play well on your device because:";
+    "WarnTooManyParts" = "This place has %d parts (%d is recommended)";
+
+// Purchasing strings
+"CannotMakePurchase" = "We are sorry, you cannot make purchases at this time. If this problem persists contact info@roblox.com";
+"HavePendingTransactionError" = "You already have pending transactions, please try again after some time. You may need to restart your device. If this problem persists contact info@roblox.com";
+"TransactionFailedTitle" = "Purchase failed";
+"TransactionFailedBody" = "Purchase failed, please contact info@roblox.com with your Apple receipt";
+"UserNeedsToSignIn" = "Roblox User %@ needs to login to complete the pending transaction before you can buy. You may need to restart your device. If this problem persists contact info@roblox.com";
+"AnyUserNeedsToSignIn" = "Please login to complete the pending transaction. If this problem persists contact info@roblox.com";
+"AppPurchasingDisabledTitle" = "In-App Purchasing disabled";
+"CannotPurchaseBecauseParentalControl" = "You are not able to make purchases.  Check your parental control settings and try again later.";
+"SessionExpired" = "Session Expired, Please logout and log back in to do the purchase";
+"DismissButtonText" = "Dismiss";
+"TransactionDelayedTitle" = "Transaction delayed";
+"TransactionDelayedBody" = "Your transaction is delayed. We are still processing your transaction, it may take some more time.";
+"PurchaseSuccessful" = "Purchase successful, it may take up to 5 minutes to be reflected in your account";
+"PurchasedFailed" = "Purchase failed, please try again";
+"WaitForAnotherRobuxPurchase" = "Please wait for some time before making Robux purchase";
+"WaitForAnotherBCPurchase" = "Please wait for some time before making Builder's Club purchase";
+"WaitForAnotherCatalogPurchase" = "Please wait for some time before making Catalog purchase";
+
+// App Rating Strings
+"RatingString" = "If you enjoy using ROBLOX, would you please rate it? It wont take more than a minute. If you are having issues or problems, please email support at support@roblox.com.";
+"RatingTitle" = "Rate ROBLOX";
+"RatingYesButton" = "Rate ROBLOX";
+"RatingNoThanksButton" = "No, Thanks";
+"RatingRemindMeLaterButton" = "Remind me later";
+
+// Build words
+"BuildWord" = "Build";
+
+// Cookies
+"CookiesClearedMessage" = "Roblox Cookies are cleared";
+"ClearCookiesWord" = "Clear Cookies";
+
+// Roblox Developer
+"RobloxDevSuccessfulPair" = "Successfuly Paired with %@";
+"RobloxDevPairFailure" = "Did not pair with Studio, did you put in the right code?";
+"RobloxDevPairFailureTimeout" = "Could not find ROBLOX Studio. Please make sure you are on the same network as ROBLOX studio.";
+"EnterHerePhrase" = "4-digit number";
+"PairWord" = "Pair";
+"RbxDevPairingInstructions" = "Enter ROBLOX Dev Code\n from ROBLOX Studio to connect";
+"RbxDevWaiting" = "Waiting for ROBLOX Studio Connection. From ROBLOX Studio go to the \"Test\" tab, then click \"Start\" with the Server checkbox enabled.";
+"RbxDevConnectionCreated" = "ROBLOX Studio connection created, waiting for setup...";
+"RbxDevStudioFound" = "ROBLOX Studio found, creating connection...";
+"RbxDevFinalizing" = "Finalizing some things...";
+"RbxDevPressConnect" = "Please press the connect button when you have a server running in ROBLOX Studio.";
+"PairHelpStep1TitleString" = "Step 1";
+"PairHelpStep2TitleString" = "Step 2";
+"PairHelpStep3TitleString" = "Step 3";
+"PairHelpStep1String" = "Click on the 'Pair Test Device' icon under the 'Test' Menu in ROBLOX Studio.";
+"PairHelpStep2String" = "Enter the 4 digit code into the Developer App on your device. You will get a message in Studio and on your device when paired succesfully.";
+"PairHelpStep3String" = "Start a server in Studio and join it using your test device.";
+
+// Games page
+"SeeAllPhrase" = "See All";
+"MoreWord" = "More";
+
+// Game details
+"CreatedWord" = "Created";
+"FavoritedWord" = "Favorited";
+"VisitedWord" = "Visited";
+"MaxPlayersPhrase" = "Max players";
+"BuilderWord" = "Builder";
+"SearchGamesPhrase" = "Search Games";
+"SearchResultsPhrase" = "Search Results";
+"PlayersOnlinePhrase" = "Online";
+
+// Leaderboards
+"PlayersWord" = "Players";
+"ClansWord" = "Clans";
+"TodayWord" = "Today";
+"PastWeekPhrase" = "Past Week";
+"PastMonthPhrase" = "Past Month";
+"AllTimePhrase" = "All Time";
+
+// Messages
+"InboxWord" = "Inbox";
+"SentWord" = "Sent";
+"NotificationsWord" = "Notifications";
+"FriendRequestsPhrase" = "Friend Requests";
+"AcceptWord" = "Accept";
+"DoNotAcceptWord" = "Not Now";
+"ByWord" = "By";
+
+// Profile page
+"FriendsWord" = "Friends";
+"RobuxWord" = "Robux";
+"TicketsWord" = "Tickets";
+"PointsWord" = "Points";
+"BadgesWord" = "Badges";
+"BuyRobuxPhrase" = "Buy Robux";
+"BuildersClubPhrase" = "Builders Club";
+"EditAccountPhrase" = "Edit Account";
+"LogOutPhrase" = "Log Out";
+"ProfileTitleFormat" = "%@'s Profile";
